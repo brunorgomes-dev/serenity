@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serenity Travel | Cusco &amp; Machu Picchu Express</title>
+  <meta name="description" content="Pacote Cusco &amp; Machu Picchu Express - 7 dias no Peru com hospedagem, transfers, trem, ingresso para Machu Picchu e guia nos passeios citados.">
+
+  <!-- Troque pelas fontes oficiais da marca, se houver. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!--
+    PLACEHOLDERS DE IMAGEM PARA SUBSTITUIR:
+    LOGO_URL: logo principal da Serenity Travel.
+    LOGO_INVERTIDA_URL: logo para fundos escuros, caso exista.
+    HERO_IMAGE_URL: imagem principal do Peru/Machu Picchu.
+    CUSCO_IMAGE_URL: imagem de Cusco.
+    MACHU_PICCHU_IMAGE_URL: imagem de Machu Picchu.
+    VALE_SAGRADO_IMAGE_URL: imagem do Vale Sagrado.
+
+    Links de referência enviados:
+    https://pixabay.com/pt/photos/peru-machu-picchu-lama-2774925/
+    https://pixabay.com/pt/photos/salinas-maras-peru-cuzco-sal-5691615/
+    https://pixabay.com/pt/photos/peru-cusco-peruano-arquitetura-2211752/
+    https://pixabay.com/pt/photos/mulher-alpaca-traje-tradicional-6516732/
+    https://pixabay.com/pt/photos/cusco-vale-sagrado-andes-502047/
+  -->
+  <meta property="og:title" content="Cusco &amp; Machu Picchu Express - 7 Dias">
+  <meta property="og:description" content="Conheça Cusco, Vale Sagrado dos Incas e Machu Picchu com suporte da Serenity Travel.">
+  <meta property="og:image" content="HERO_IMAGE_URL">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <div class="container header__inner">
+      <a class="brand" href="#topo" aria-label="Serenity Travel - início" data-scroll>
+        <span class="brand__mark" aria-hidden="true">
+          <!-- Substitua por <img src="LOGO_URL" alt="Serenity Travel"> quando inserir a logo final. -->
+          <span class="brand__initial">S</span>
+        </span>
+        <span class="brand__text">
+          <strong>Serenity</strong>
+          <small>Travel</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="main-navigation" aria-expanded="false" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" data-menu>
+        <a href="#pacote" data-scroll>Pacote</a>
+        <a href="#roteiro" data-scroll>Roteiro</a>
+        <a href="#incluso" data-scroll>Incluso</a>
+        <a href="#contato" data-scroll>Contato</a>
+      </nav>
+
+      <a class="btn btn--small btn--outline header__cta" href="#contato" data-scroll>Solicitar proposta</a>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero section" id="pacote">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <span class="eyebrow">Pacote Peru</span>
+          <p class="hero__agency">Serenity Travel apresenta</p>
+          <h1>Cusco &amp; Machu Picchu Express &ndash; 7 Dias</h1>
+          <p class="hero__lead">Descubra o Peru em uma viagem organizada para conhecer Cusco, o Vale Sagrado dos Incas e a impressionante Machu Picchu.</p>
+          <p class="hero__support">Um roteiro completo para quem deseja viver essa experiência com mais tranquilidade, incluindo hospedagem, transfers, trem até Aguas Calientes, ingresso para Machu Picchu e guia nos passeios citados.</p>
+
+          <div class="tag-list" aria-label="Destaques do pacote">
+            <span>7 dias no Peru</span>
+            <span>Cusco + Machu Picchu</span>
+            <span>Vale Sagrado dos Incas</span>
+            <span>Consulte aéreo saindo da sua cidade</span>
+          </div>
+
+          <div class="hero__offer" aria-label="Preco do pacote">
+            <span class="offer__label">A partir de</span>
+            <strong>Até 10x de R$ 699</strong>
+            <span>ou 7% de desconto no Pix</span>
+            <small>Valores por pessoa em quarto duplo.</small>
+          </div>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contato" data-scroll>Quero receber minha proposta</a>
+            <a class="btn btn--ghost" href="#roteiro" data-scroll>Ver roteiro de 7 dias</a>
+          </div>
+        </div>
+
+        <aside class="hero__panel reveal" aria-label="Formulário rápido de contato">
+          <div class="hero-card">
+            <div class="hero-card__visual">
+              <!-- Para usar foto real, troque no CSS a variavel --image-hero por url("HERO_IMAGE_URL"). -->
+              <div class="hero-card__price">
+                <span>Condição especial</span>
+                <strong>10x R$ 699</strong>
+              </div>
+            </div>
+
+            <form class="lead-form lead-form--compact" data-lead-form>
+              <div class="form__heading">
+                <span>Solicite agora</span>
+                <h2>Receba os detalhes do pacote</h2>
+              </div>
+
+              <label>
+                <span>Nome completo</span>
+                <input type="text" name="nome" autocomplete="name" required>
+              </label>
+
+              <label>
+                <span>WhatsApp</span>
+                <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" data-whatsapp required>
+              </label>
+
+              <label>
+                <span>E-mail</span>
+                <input type="email" name="email" autocomplete="email" placeholder="seu@email.com" required>
+              </label>
+
+              <div class="form__row">
+                <label>
+                  <span>Cidade de saída</span>
+                  <input type="text" name="cidade" autocomplete="address-level2" required>
+                </label>
+
+                <label>
+                  <span>Número de viajantes</span>
+                  <input type="number" name="viajantes" min="1" max="30" value="2" required>
+                </label>
+              </div>
+
+              <button class="btn btn--primary btn--full" type="submit">Quero receber minha proposta</button>
+              <p class="form__note">A equipe da agência entrará em contato com as informações do pacote e disponibilidade.</p>
+              <p class="form__message" role="status" aria-live="polite" data-form-message></p>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="benefits section section--tight">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="eyebrow">Viagem organizada</span>
+          <h2>O essencial para conhecer o Peru com tranquilidade</h2>
+        </div>
+
+        <div class="benefit-grid">
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon">7D</span>
+            <h3>7 dias de viagem</h3>
+            <p>Um roteiro express bem distribuido para aproveitar Cusco, Machu Picchu e o Vale Sagrado.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon">MP</span>
+            <h3>Machu Picchu incluso</h3>
+            <p>Ingresso para a cidadela e visita guiada para viver o principal momento da viagem.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon">3*</span>
+            <h3>Hotel 3 estrelas</h3>
+            <p>Hospedagem no Hotel Kayara Cusco 3 estrelas ou similar, conforme disponibilidade.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon">TR</span>
+            <h3>Trem e ônibus</h3>
+            <p>Trechos de ida e volta até Aguas Calientes e Machu Picchu previstos no pacote.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon">GU</span>
+            <h3>Guias nos passeios</h3>
+            <p>Acompanhamento nos passeios citados para uma experiência mais segura e contextualizada.</p>
+          </article>
+
+          <article class="benefit-card reveal">
+            <span class="benefit-card__icon">RO</span>
+            <h3>Roteiro personalizavel</h3>
+            <p>Montamos ou adequamos roteiros personalizados conforme sua necessidade.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section">
+      <div class="container experience__grid">
+        <div class="experience__copy reveal">
+          <span class="eyebrow">Experiencia no Peru</span>
+          <h2>Uma experiência completa no coração do Peru</h2>
+          <p>Entre paisagens andinas, história milenar e cidades cheias de cultura, essa viagem foi pensada para quem deseja conhecer o Peru com organização, conforto e suporte especializado.</p>
+          <a class="text-link" href="#contato" data-scroll>Consultar disponibilidade</a>
+        </div>
+
+        <div class="gallery" aria-label="Destaques visuais do roteiro">
+          <article class="gallery-card gallery-card--cusco reveal">
+            <!-- Troque no CSS a variavel --image-cusco por url("CUSCO_IMAGE_URL"). -->
+            <span>Cusco</span>
+            <h3>Arquitetura, mercados e herança inca</h3>
+          </article>
+
+          <article class="gallery-card gallery-card--vale reveal">
+            <!-- Troque no CSS a variavel --image-vale por url("VALE_SAGRADO_IMAGE_URL"). -->
+            <span>Vale Sagrado dos Incas</span>
+            <h3>Paisagens andinas e cultura viva</h3>
+          </article>
+
+          <article class="gallery-card gallery-card--machu reveal">
+            <!-- Troque no CSS a variavel --image-machu por url("MACHU_PICCHU_IMAGE_URL"). -->
+            <span>Machu Picchu</span>
+            <h3>A Cidade Perdida dos Incas</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="itinerary section" id="roteiro">
+      <div class="container">
+        <div class="section-heading section-heading--center reveal">
+          <span class="eyebrow">Roteiro dia a dia</span>
+          <h2>7 dias entre Cusco, Vale Sagrado e Machu Picchu</h2>
+          <p>Uma programacao objetiva, com os principais pontos do Peru em uma jornada express e bem acompanhada.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 1</span>
+            <div>
+              <h3>Embarque rumo ao Peru</h3>
+              <p>Início da jornada com saída em voo de Guarulhos com destino ao Peru.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 2</span>
+            <div>
+              <h3>Chegada em Cusco e Aclimatação</h3>
+              <p>Recepção no aeroporto, traslado para o hotel e dia dedicado ao descanso e adaptação à altitude.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 3</span>
+            <div>
+              <h3>Manhã Livre e City Tour em Cusco</h3>
+              <p>Manhã livre para explorar Cusco e, à tarde, passeio por Qorikancha, Sacsayhuamán, Qenqo, Puka Pukara e Tambomachay.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 4</span>
+            <div>
+              <h3>Machu Picchu, a Cidade Perdida dos Incas</h3>
+              <p>Viagem de trem panorâmico até Aguas Calientes e visita guiada à cidadela de Machu Picchu.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 5</span>
+            <div>
+              <h3>Vale Sagrado dos Incas</h3>
+              <p>Passeio por Chinchero, Moray, Salineras de Maras, Ollantaytambo e Pisac, com almoço buffet em Urubamba.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 6</span>
+            <div>
+              <h3>Dia Livre em Cusco e Passeios Opcionais</h3>
+              <p>Dia livre para explorar Cusco ou contratar passeios opcionais como Montanha Colorida ou Laguna Humantay.</p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal">
+            <span class="timeline__day">Dia 7</span>
+            <div>
+              <h3>Check-out e Transfer para o Aeroporto</h3>
+              <p>Café da manhã, check-out, traslado ao aeroporto de Cusco e encerramento da viagem.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="included section" id="incluso">
+      <div class="container included__grid">
+        <div class="included__copy reveal">
+          <span class="eyebrow">O que esta incluso</span>
+          <h2>Itens principais ja contemplados no pacote</h2>
+          <p>Uma base completa para você viajar com mais previsibilidade, deixando os detalhes operacionais com a Serenity Travel.</p>
+        </div>
+
+        <div class="included__list reveal">
+          <div class="check-item">Voos ida e volta saindo de São Paulo</div>
+          <div class="check-item">Hotel Kayara Cusco 3 estrelas ou similar</div>
+          <div class="check-item">Transfers citados no roteiro</div>
+          <div class="check-item">Trens e ônibus de ida e volta no trecho Cusco, Aguas Calientes e Machu Picchu</div>
+          <div class="check-item">Ingresso para Machu Picchu</div>
+          <div class="check-item">Guia em todos os passeios citados no roteiro</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="custom-trip section section--tight">
+      <div class="container">
+        <div class="custom-trip__box reveal">
+          <div>
+            <span class="eyebrow">Roteiro personalizado</span>
+            <h2>Quer ajustar sua viagem?</h2>
+            <p>Além do pacote principal, a agência também pode montar ou adequar roteiros personalizados conforme sua cidade de saída, número de viajantes, preferências e disponibilidade.</p>
+          </div>
+          <a class="btn btn--secondary" href="#contato" data-scroll>Consultar opções personalizadas</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="offer section">
+      <div class="container">
+        <div class="offer-card reveal">
+          <div class="offer-card__copy">
+            <span class="eyebrow">Condição de pagamento</span>
+            <h2>Condição especial para sua viagem ao Peru</h2>
+            <p>Garanta uma consultoria com a equipe para conferir disponibilidade, melhores datas e opções de saída.</p>
+          </div>
+
+          <div class="offer-card__price">
+            <span>A partir de</span>
+            <strong>Até 10x de R$ 699</strong>
+            <small>ou 7% de desconto no Pix</small>
+            <p>Valores por pessoa em quarto duplo.</p>
+            <em>Consulte aéreo saindo da sua cidade</em>
+          </div>
+
+          <a class="btn btn--primary" href="#contato" data-scroll>Quero receber minha proposta</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contato">
+      <div class="container contact__grid">
+        <div class="contact__copy reveal">
+          <span class="eyebrow">Contato</span>
+          <h2>Receba os detalhes do pacote</h2>
+          <p>Preencha seus dados para consultar disponibilidade, condições de pagamento e opções de saída para sua viagem ao Peru.</p>
+
+          <div class="contact__trust">
+            <div>
+              <strong>Suporte especializado</strong>
+              <span>Antes, durante e apos a viagem.</span>
+            </div>
+            <div>
+              <strong>Roteiro ajustavel</strong>
+              <span>Pacotes adequados ao seu perfil.</span>
+            </div>
+            <div>
+              <strong>Atendimento humano</strong>
+              <span>Equipe preparada para orientar sua decisao.</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="lead-form lead-form--large reveal" data-lead-form>
+          <div class="form__heading">
+            <span>Formulário de proposta</span>
+            <h2>Solicitar informações do pacote</h2>
+          </div>
+
+          <label>
+            <span>Nome completo</span>
+            <input type="text" name="nome" autocomplete="name" required>
+          </label>
+
+          <label>
+            <span>WhatsApp</span>
+            <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" data-whatsapp required>
+          </label>
+
+          <label>
+            <span>E-mail</span>
+            <input type="email" name="email" autocomplete="email" placeholder="seu@email.com" required>
+          </label>
+
+          <div class="form__row">
+            <label>
+              <span>Cidade de saída</span>
+              <input type="text" name="cidade" autocomplete="address-level2" required>
+            </label>
+
+            <label>
+              <span>Numero de viajantes</span>
+              <input type="number" name="viajantes" min="1" max="30" value="2" required>
+            </label>
+          </div>
+
+          <button class="btn btn--primary btn--full" type="submit">Quero receber minha proposta</button>
+          <p class="form__note">A equipe da agência entrará em contato com as informações do pacote e disponibilidade.</p>
+          <p class="form__message" role="status" aria-live="polite" data-form-message></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand brand--footer" href="#topo" data-scroll>
+          <span class="brand__mark" aria-hidden="true">
+            <!-- Substitua por <img src="LOGO_INVERTIDA_URL" alt="Serenity Travel"> se preferir usar a logo no rodape. -->
+            <span class="brand__initial">S</span>
+          </span>
+          <span class="brand__text">
+            <strong>Serenity</strong>
+            <small>Travel</small>
+          </span>
+        </a>
+        <p>Ecoturismo, turismo sustentável e roteiros personalizados no Brasil e no mundo.</p>
+      </div>
+
+      <div class="footer__info">
+        <h2>Informações finais</h2>
+        <!-- INSERIR AQUI AS INFORMAÇÕES DO RODAPÉ DO SITE ATUAL:
+          Nome da agência
+          CNPJ, se houver
+          Endereço, se houver
+          Redes sociais
+          Links institucionais
+          Informações legais
+        -->
+        <p>Serenity Travel</p>
+        <p>CNPJ: inserir informação</p>
+        <p>Endereço: inserir informação</p>
+        <p>Redes sociais: inserir links</p>
+      </div>
+
+      <div class="footer__links">
+        <h2>Navegação</h2>
+        <a href="#pacote" data-scroll>Pacote</a>
+        <a href="#roteiro" data-scroll>Roteiro</a>
+        <a href="#incluso" data-scroll>Incluso</a>
+        <a href="#contato" data-scroll>Contato</a>
+      </div>
+    </div>
+
+    <div class="container fine-print">
+      <p>Valores por pessoa em quarto duplo com mochila e mala de mão sem mala despachada. Sujeito a disponibilidade e alteração de preço sem aviso prévio. Valores baseados em cotação feita em 02/05/2026 para viagem em 05/09/2026. As atividades podem ser alteradas ou canceladas devido a condições climáticas ou imprevistos de força maior. Parcelamento no cartão de crédito sujeito à análise para o número de parcelas.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
